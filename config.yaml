@@ -1,0 +1,11 @@
+brand_url: "www.cubehq.ai"
+competitor_url: "https://brandcompetitor.com"
+search_ads_budget: 1500
+shopping_ads_budget: 1000
+pmax_ads_budget: 800
+conversion_rate: 0.02
+target_cpa: 100
+locations:
+  - Mumbai
+  - Delhi
+  - Bangalore

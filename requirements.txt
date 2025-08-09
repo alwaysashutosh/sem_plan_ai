@@ -1,0 +1,7 @@
+pandas
+openai
+requests
+beautifulsoup4
+PyYAML
+urllib3
+python-dotenv
